@@ -349,7 +349,7 @@
       ]
     },
     "equities-bonds/dealer-gamma-amplification": {
-      "status": "active",
+      "status": "complete",
       "sourceSha": "146bf00f69ead2bee6b6388d935857980b7ac7c1",
       "campaigns": [
         {
