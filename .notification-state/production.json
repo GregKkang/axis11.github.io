@@ -353,7 +353,7 @@
       "sourceSha": "146bf00f69ead2bee6b6388d935857980b7ac7c1",
       "campaigns": [
         {
-          "status": "created",
+          "status": "sending",
           "payload": {
             "lang": "en",
             "name": "AXIS11 equities-bonds/dealer-gamma-amplification en",
