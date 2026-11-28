@@ -375,7 +375,7 @@
           "acceptedAt": "2026-11-28T23:16:49.886Z"
         },
         {
-          "status": "created",
+          "status": "sending",
           "payload": {
             "lang": "ko",
             "name": "AXIS11 equities-bonds/dealer-gamma-amplification ko",
