@@ -375,7 +375,7 @@
           "acceptedAt": "2026-11-28T23:16:49.886Z"
         },
         {
-          "status": "sending",
+          "status": "accepted",
           "payload": {
             "lang": "ko",
             "name": "AXIS11 equities-bonds/dealer-gamma-amplification ko",
@@ -393,7 +393,8 @@
             "link": "https://axis11research.com/research/equities-bonds/dealer-gamma-amplification/ko/",
             "htmlContent": "<!doctype html><html lang=\"ko\"><body><p>AXIS11 Research</p><h1><a href=\"https://axis11research.com/research/equities-bonds/dealer-gamma-amplification/ko/\" style=\"color:#111;text-decoration:none\">Dealer Gamma는 시장의 하락을 어떻게 증폭시켰는가?</a></h1><p style=\"margin:0 0 18px;line-height:1.7\">최근 미국 증시의 조정에서 주목할 부분은 하락폭뿐 아니라 하락의 속도다. AI 투자 수익성에 대한 의구심, 높은 장기금리, 기업의 신용위험 등 시장 하락을 설명할 수 있는 요인들은 존재했다. 하지만 이러한 요인만으로 시장이 단기간에 그렇게 빠르게 하락한 이유를 모두 설명하기는 어렵다.</p><p style=\"margin:0 0 18px;line-height:1.7\">이번 조정에서 주목해야 할 또 하나의 변수는 옵션시장의 Dealer Gamma다.</p><p style=\"margin:0 0 18px;line-height:1.7\">이전 AXIS11 Research Dealer Gamma는 시장을 어디까지 움직이는가에서는 Dealer Gamma가 시장의 방향을 예측할 수 있는지를 분석했다. 이번에는 다른 관점에서 접근한다. Dealer Gamma가 시장 하락의 원인이었는지가 아니라, 이미 시작된 하락을 얼마나 증폭시킬 수 있었는지를 살펴본다.</p><p style=\"margin:0 0 18px;line-height:1.7\">옵션을 거래하는 Dealer는 일반적으로 기초자산의 가격 변화에 따른 위험을 줄이기 위해 주식이나 지수선물을 이용해 Delta Hedging을 한다. 이 과정에서 Dealer가 보유한 Gamma의 방향에 따라 헤지 거래가 시장에 미치는 영향은 달라진다.</p><p><a href=\"https://axis11research.com/research/equities-bonds/dealer-gamma-amplification/ko/\" style=\"display:inline-block;padding:12px 20px;background:#163a36;color:#fff;text-decoration:none;border-radius:6px\">리서치 읽기</a></p><p><a href=\"{{ unsubscribe }}\">구독 취소</a></p></body></html>"
           },
-          "campaignId": 26
+          "campaignId": 26,
+          "acceptedAt": "2026-11-28T23:16:56.597Z"
         }
       ]
     }
