@@ -353,7 +353,7 @@
       "sourceSha": "146bf00f69ead2bee6b6388d935857980b7ac7c1",
       "campaigns": [
         {
-          "status": "sending",
+          "status": "accepted",
           "payload": {
             "lang": "en",
             "name": "AXIS11 equities-bonds/dealer-gamma-amplification en",
@@ -371,7 +371,8 @@
             "link": "https://axis11research.com/research/equities-bonds/dealer-gamma-amplification/",
             "htmlContent": "<!doctype html><html lang=\"en\"><body><p>AXIS11 Research</p><h1><a href=\"https://axis11research.com/research/equities-bonds/dealer-gamma-amplification/\" style=\"color:#111;text-decoration:none\">How Dealer Gamma Amplified the Selloff</a></h1><p style=\"margin:0 0 18px;line-height:1.7\">The recent US equity correction was striking for its speed as well as its depth. Concerns about AI investment returns, high long-term yields and corporate credit provided a fundamental backdrop. Options positioning offers another way to examine how the selling gathered momentum.</p><p style=\"margin:0 0 18px;line-height:1.7\">The relevant exposure is dealer gamma: how quickly an options dealer’s price sensitivity changes as the underlying market moves.</p><p style=\"margin:0 0 18px;line-height:1.7\">An earlier AXIS11 Research note, How Far Does Dealer Gamma Move the Market?, examined whether gamma could predict market direction. This note asks how dealer hedging may have amplified a decline already under way, and what changed as the market rebounded.</p><p style=\"margin:0 0 18px;line-height:1.7\">Options dealers typically manage directional exposure by delta-hedging with shares or index futures. Gamma determines how that hedge needs to change when the underlying price moves.</p><p><a href=\"https://axis11research.com/research/equities-bonds/dealer-gamma-amplification/\" style=\"display:inline-block;padding:12px 20px;background:#163a36;color:#fff;text-decoration:none;border-radius:6px\">Read Research</a></p><p><a href=\"{{ unsubscribe }}\">Unsubscribe</a></p></body></html>"
           },
-          "campaignId": 25
+          "campaignId": 25,
+          "acceptedAt": "2026-11-28T23:16:49.886Z"
         },
         {
           "status": "ready",
