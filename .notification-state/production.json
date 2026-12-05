@@ -403,7 +403,7 @@
       "sourceSha": "0fb94f16a5847723b09fa0bd62b6634ad046e8dc",
       "campaigns": [
         {
-          "status": "ready",
+          "status": "creating",
           "payload": {
             "lang": "en",
             "name": "AXIS11 global-macro/treasury-duration-1987-signal en",
