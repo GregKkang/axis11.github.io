@@ -425,7 +425,7 @@
           "acceptedAt": "2026-12-05T00:32:02.150Z"
         },
         {
-          "status": "ready",
+          "status": "creating",
           "payload": {
             "lang": "ko",
             "name": "AXIS11 global-macro/treasury-duration-1987-signal ko",
