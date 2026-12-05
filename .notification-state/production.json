@@ -403,7 +403,7 @@
       "sourceSha": "0fb94f16a5847723b09fa0bd62b6634ad046e8dc",
       "campaigns": [
         {
-          "status": "creating",
+          "status": "created",
           "payload": {
             "lang": "en",
             "name": "AXIS11 global-macro/treasury-duration-1987-signal en",
@@ -420,7 +420,8 @@
             "previewText": "From August to October, US long-term yields rose alongside a stronger dollar and weaker gold. In November, yields fell, but the dollar held its gains and gold declined further. Treasury meanwhile increased the limits on long-dated bond buybacks. If those purchases are financed with bills, investors hold less long-term interest-rate exposure while the government resets its borrowing costs more often.",
             "link": "https://axis11research.com/research/global-macro/treasury-duration-1987-signal/",
             "htmlContent": "<!doctype html><html lang=\"en\"><body><p>AXIS11 Research</p><h1><a href=\"https://axis11research.com/research/global-macro/treasury-duration-1987-signal/\" style=\"color:#111;text-decoration:none\">Can Treasury Buybacks Contain Long Yields While the Fed Tightens?</a></h1><p style=\"margin:0 0 18px;line-height:1.7\">From August to October, US long-term yields rose alongside a stronger dollar and weaker gold. In November, yields fell, but the dollar held its gains and gold declined further. Treasury meanwhile increased the limits on long-dated bond buybacks. If those purchases are financed with bills, investors hold less long-term interest-rate exposure while the government resets its borrowing costs more often.</p><p style=\"margin:0 0 18px;line-height:1.7\">That trade-off matters if high rates persist. In an adverse scenario, tighter Fed policy and continued fiscal expansion could increase concern about the government’s financing costs. Investors might then require higher long yields even as demand for dollar assets weakens and gold strengthens. The spring of 1987 provides a historical example of that market combination, though the forces behind it were different.</p><p style=\"margin:0 0 18px;line-height:1.7\">The Fed raised its policy rate by 0.25 percentage points in September, then held the target range at 3.75–4.00% in October. Markets continued to consider further increases. The Treasury Borrowing Advisory Committee (TBAC) reported on 4 November that the two-year yield had risen roughly 50bp since early August, against about 40bp for the ten-year. Yields rose while the gap between long and short rates narrowed: a bear flattening. September FOMC minutes · October FOMC decision · November TBAC report</p><p style=\"margin:0 0 18px;line-height:1.7\">The monthly average ten-year yield rose 45bp from August to October. The BIS dollar index gained 1.5% and gold fell 6.9% over the same period. In November, the ten-year average declined 16bp, yet gold fell another 6.9% and the Fed’s broad dollar index rose 1.1% from October. The November dollar figure uses a different index because the BIS series was not yet updated. Fed broad dollar index · World Bank monthly gold price · WGC October commentary</p><p><a href=\"https://axis11research.com/research/global-macro/treasury-duration-1987-signal/\" style=\"display:inline-block;padding:12px 20px;background:#163a36;color:#fff;text-decoration:none;border-radius:6px\">Read Research</a></p><p><a href=\"{{ unsubscribe }}\">Unsubscribe</a></p></body></html>"
-          }
+          },
+          "campaignId": 27
         },
         {
           "status": "ready",
