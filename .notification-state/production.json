@@ -425,7 +425,7 @@
           "acceptedAt": "2026-12-05T00:32:02.150Z"
         },
         {
-          "status": "creating",
+          "status": "created",
           "payload": {
             "lang": "ko",
             "name": "AXIS11 global-macro/treasury-duration-1987-signal ko",
@@ -442,7 +442,8 @@
             "previewText": "8~10월에는 장기금리 상승과 달러 강세, 금 약세가 함께 나타났다. 11월에는 장기금리가 내렸지만 달러 강세와 금 약세는 이어졌다. 그 사이 재무부는 장기채 바이백 한도를 높였다. 매입 자금을 단기채로 조달하면 장기 금리위험은 민간에서 정부로 옮겨가고, 정부의 이자비용은 차환 시점의 금리에 더 민감해진다.",
             "link": "https://axis11research.com/research/global-macro/treasury-duration-1987-signal/ko/",
             "htmlContent": "<!doctype html><html lang=\"ko\"><body><p>AXIS11 Research</p><h1><a href=\"https://axis11research.com/research/global-macro/treasury-duration-1987-signal/ko/\" style=\"color:#111;text-decoration:none\">Fed는 올리고 재무부는 사들인다. 미국 장기금리는 버틸 수 있을까?</a></h1><p style=\"margin:0 0 18px;line-height:1.7\">8~10월에는 장기금리 상승과 달러 강세, 금 약세가 함께 나타났다. 11월에는 장기금리가 내렸지만 달러 강세와 금 약세는 이어졌다. 그 사이 재무부는 장기채 바이백 한도를 높였다. 매입 자금을 단기채로 조달하면 장기 금리위험은 민간에서 정부로 옮겨가고, 정부의 이자비용은 차환 시점의 금리에 더 민감해진다.</p><p style=\"margin:0 0 18px;line-height:1.7\">최악의 시나리오는 미국 국채에 대한 신뢰 하락이다. Fed 인상 사이클에 재정확대가 겹치면 해외투자자가 더 높은 보상을 요구하고, 장기금리 상승과 달러 약세, 금 강세가 함께 나타날 수 있다. 1987년 봄에 실제로 그런 조합이 나타났다.</p><p style=\"margin:0 0 18px;line-height:1.7\">Fed는 9월에 정책금리를 0.25%포인트 올렸고 10월에는 3.75~4.00%로 유지했다. 가을 들어 시장은 추가 인상 가능성을 반영했다. 11월 4일 TBAC 보고서에 따르면 8월 초 이후 2년물 금리는 약 50bp, 10년물은 약 40bp 올랐다. 단기금리가 더 많이 오르면서 곡선이 평탄해졌다(베어 플래트닝). Fed 9월 회의록 · Fed 10월 결정 · 11월 TBAC 보고서</p><p style=\"margin:0 0 18px;line-height:1.7\">8~10월 10년물 월평균은 45bp 올랐고 BIS 달러 지수는 1.5% 강세, 금은 6.9% 하락했다. 11월에는 10년물 월평균이 16bp 내렸지만 금은 추가로 6.9% 떨어졌고, 연준 광의 달러 지수는 10월보다 1.1% 올랐다. 11월 달러 흐름은 연준 광의 지수로 별도 확인했다. 연준 광의 달러 지수 · 세계은행 월평균 금값 · WGC 10월 코멘터리</p><p><a href=\"https://axis11research.com/research/global-macro/treasury-duration-1987-signal/ko/\" style=\"display:inline-block;padding:12px 20px;background:#163a36;color:#fff;text-decoration:none;border-radius:6px\">리서치 읽기</a></p><p><a href=\"{{ unsubscribe }}\">구독 취소</a></p></body></html>"
-          }
+          },
+          "campaignId": 28
         }
       ]
     }
