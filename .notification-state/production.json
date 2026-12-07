@@ -475,7 +475,7 @@
           "acceptedAt": "2026-12-07T01:18:43.235Z"
         },
         {
-          "status": "created",
+          "status": "sending",
           "payload": {
             "lang": "ko",
             "name": "AXIS11 technology/ai-and-the-post-quantum-transition ko",
