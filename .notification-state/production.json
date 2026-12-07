@@ -447,6 +447,52 @@
           "acceptedAt": "2026-12-05T00:32:08.924Z"
         }
       ]
+    },
+    "technology/ai-and-the-post-quantum-transition": {
+      "status": "active",
+      "sourceSha": "9c47403e3184fc23bec7425bff261d670eeb62d5",
+      "campaigns": [
+        {
+          "status": "ready",
+          "payload": {
+            "lang": "en",
+            "name": "AXIS11 technology/ai-and-the-post-quantum-transition en",
+            "sender": {
+              "name": "AXIS11 Research",
+              "email": "greg@axis11research.com"
+            },
+            "recipients": {
+              "segmentIds": [
+                1
+              ]
+            },
+            "subject": "[AXIS11 Research] AI Is Accelerating the Post-Quantum Transition. Is a New IT Spending Cycle Beginning?",
+            "previewText": "Cryptographic security became a market-moving theme last week. Reports suggested that AI had found a new mathematical route to undermining cryptography now in use. On 3 December, Cloudflare moved its target for completing the migration to post-quantum cryptography (PQC) from 2029 to 2027. After the close on 5 December, OpenAI and Anthropic said they would finish migrating their own systems by the first half of 2027.",
+            "link": "https://axis11research.com/research/technology/ai-and-the-post-quantum-transition/",
+            "htmlContent": "<!doctype html><html lang=\"en\"><body><p>AXIS11 Research</p><h1><a href=\"https://axis11research.com/research/technology/ai-and-the-post-quantum-transition/\" style=\"color:#111;text-decoration:none\">AI Is Accelerating the Post-Quantum Transition. Is a New IT Spending Cycle Beginning?</a></h1><p style=\"margin:0 0 18px;line-height:1.7\">Cryptographic security became a market-moving theme last week. Reports suggested that AI had found a new mathematical route to undermining cryptography now in use. On 3 December, Cloudflare moved its target for completing the migration to post-quantum cryptography (PQC) from 2029 to 2027. After the close on 5 December, OpenAI and Anthropic said they would finish migrating their own systems by the first half of 2027.</p><p style=\"margin:0 0 18px;line-height:1.7\">Investors faced the possibility that AI-assisted mathematical advances could bring cryptographic risks forward, before sufficiently powerful quantum computers arrive. Cybersecurity and quantum-computing shares rose sharply, while crypto-linked shares fell.</p><p style=\"margin:0 0 18px;line-height:1.7\">This note traces the announcements, separates public findings from undisclosed claims, and examines how faster migration could translate into IT spending. All event dates are US dates.</p><p style=\"margin:0 0 18px;line-height:1.7\">Cloudflare’s chief executive, Matthew Prince, said he had been briefed in advance and that the matter was serious but that he could not yet disclose details. The US government likewise confirmed that AI companies had made findings affecting the security of some cryptography in use, while holding that no immediate, broad threat had materialised. Fortune interview with Prince · Joint statement</p><p><a href=\"https://axis11research.com/research/technology/ai-and-the-post-quantum-transition/\" style=\"display:inline-block;padding:12px 20px;background:#163a36;color:#fff;text-decoration:none;border-radius:6px\">Read Research</a></p><p><a href=\"{{ unsubscribe }}\">Unsubscribe</a></p></body></html>"
+          }
+        },
+        {
+          "status": "ready",
+          "payload": {
+            "lang": "ko",
+            "name": "AXIS11 technology/ai-and-the-post-quantum-transition ko",
+            "sender": {
+              "name": "AXIS11 Research",
+              "email": "greg@axis11research.com"
+            },
+            "recipients": {
+              "segmentIds": [
+                2
+              ]
+            },
+            "subject": "[AXIS11 Research] AI가 앞당긴 양자보안 시대 — 새로운 IT 투자 사이클의 시작인가?",
+            "previewText": "지난주 시장을 움직인 뉴스는 보안이었다. AI가 기존 암호체계를 무력화할 수 있는 새로운 수학적 방법을 찾아냈을 가능성이 제기됐다. 12월 3일 Cloudflare는 양자내성암호(PQC) 전환 완료 목표를 2029년에서 2027년으로 앞당겼고, 12월 5일 장 마감 뒤에는 OpenAI와 Anthropic이 자체 시스템의 전환을 2027년 상반기까지 끝내겠다고 발표했다.",
+            "link": "https://axis11research.com/research/technology/ai-and-the-post-quantum-transition/ko/",
+            "htmlContent": "<!doctype html><html lang=\"ko\"><body><p>AXIS11 Research</p><h1><a href=\"https://axis11research.com/research/technology/ai-and-the-post-quantum-transition/ko/\" style=\"color:#111;text-decoration:none\">AI가 앞당긴 양자보안 시대 — 새로운 IT 투자 사이클의 시작인가?</a></h1><p style=\"margin:0 0 18px;line-height:1.7\">지난주 시장을 움직인 뉴스는 보안이었다. AI가 기존 암호체계를 무력화할 수 있는 새로운 수학적 방법을 찾아냈을 가능성이 제기됐다. 12월 3일 Cloudflare는 양자내성암호(PQC) 전환 완료 목표를 2029년에서 2027년으로 앞당겼고, 12월 5일 장 마감 뒤에는 OpenAI와 Anthropic이 자체 시스템의 전환을 2027년 상반기까지 끝내겠다고 발표했다.</p><p style=\"margin:0 0 18px;line-height:1.7\">정리하면 양자컴퓨터가 충분히 발전해야 생길 것으로 봤던 보안 위협이 AI 때문에 앞당겨질 수 있다는 우려다. 사이버보안과 양자컴퓨팅 관련 기업의 주가는 급등했고, 암호자산 관련 종목은 급락했다.</p><p style=\"margin:0 0 18px;line-height:1.7\">이 글은 지난주 공개된 연구와 정부 발표를 시간 순서로 정리하고, 확인된 사실과 확인되지 않은 추정을 나눈 다음, 이 변화가 IT 투자로 이어질 수 있는 경로와 그것을 확인할 방법을 검토한다. 날짜는 미국 기준이다.</p><p style=\"margin:0 0 18px;line-height:1.7\">Cloudflare의 CEO Matthew Prince는 관련 내용을 사전에 전달받았으며, 사안이 중대하지만 아직 세부 내용을 공개할 수 없다는 취지로 발언했다. 미국 정부 역시 AI 기업들이 현재 사용 중인 일부 암호체계의 안전성에 영향을 미치는 발견을 했다고 밝혔지만, 즉각적이고 광범위한 위협이 발생한 것은 아니라는 입장이다. Fortune의 Prince 인터뷰 · 양사 성명</p><p><a href=\"https://axis11research.com/research/technology/ai-and-the-post-quantum-transition/ko/\" style=\"display:inline-block;padding:12px 20px;background:#163a36;color:#fff;text-decoration:none;border-radius:6px\">리서치 읽기</a></p><p><a href=\"{{ unsubscribe }}\">구독 취소</a></p></body></html>"
+          }
+        }
+      ]
     }
   }
 }
