@@ -453,7 +453,7 @@
       "sourceSha": "9c47403e3184fc23bec7425bff261d670eeb62d5",
       "campaigns": [
         {
-          "status": "creating",
+          "status": "created",
           "payload": {
             "lang": "en",
             "name": "AXIS11 technology/ai-and-the-post-quantum-transition en",
@@ -470,7 +470,8 @@
             "previewText": "Cryptographic security became a market-moving theme last week. Reports suggested that AI had found a new mathematical route to undermining cryptography now in use. On 3 December, Cloudflare moved its target for completing the migration to post-quantum cryptography (PQC) from 2029 to 2027. After the close on 5 December, OpenAI and Anthropic said they would finish migrating their own systems by the first half of 2027.",
             "link": "https://axis11research.com/research/technology/ai-and-the-post-quantum-transition/",
             "htmlContent": "<!doctype html><html lang=\"en\"><body><p>AXIS11 Research</p><h1><a href=\"https://axis11research.com/research/technology/ai-and-the-post-quantum-transition/\" style=\"color:#111;text-decoration:none\">AI Is Accelerating the Post-Quantum Transition. Is a New IT Spending Cycle Beginning?</a></h1><p style=\"margin:0 0 18px;line-height:1.7\">Cryptographic security became a market-moving theme last week. Reports suggested that AI had found a new mathematical route to undermining cryptography now in use. On 3 December, Cloudflare moved its target for completing the migration to post-quantum cryptography (PQC) from 2029 to 2027. After the close on 5 December, OpenAI and Anthropic said they would finish migrating their own systems by the first half of 2027.</p><p style=\"margin:0 0 18px;line-height:1.7\">Investors faced the possibility that AI-assisted mathematical advances could bring cryptographic risks forward, before sufficiently powerful quantum computers arrive. Cybersecurity and quantum-computing shares rose sharply, while crypto-linked shares fell.</p><p style=\"margin:0 0 18px;line-height:1.7\">This note traces the announcements, separates public findings from undisclosed claims, and examines how faster migration could translate into IT spending. All event dates are US dates.</p><p style=\"margin:0 0 18px;line-height:1.7\">Cloudflare’s chief executive, Matthew Prince, said he had been briefed in advance and that the matter was serious but that he could not yet disclose details. The US government likewise confirmed that AI companies had made findings affecting the security of some cryptography in use, while holding that no immediate, broad threat had materialised. Fortune interview with Prince · Joint statement</p><p><a href=\"https://axis11research.com/research/technology/ai-and-the-post-quantum-transition/\" style=\"display:inline-block;padding:12px 20px;background:#163a36;color:#fff;text-decoration:none;border-radius:6px\">Read Research</a></p><p><a href=\"{{ unsubscribe }}\">Unsubscribe</a></p></body></html>"
-          }
+          },
+          "campaignId": 29
         },
         {
           "status": "ready",
