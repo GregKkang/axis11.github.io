@@ -453,7 +453,7 @@
       "sourceSha": "9c47403e3184fc23bec7425bff261d670eeb62d5",
       "campaigns": [
         {
-          "status": "ready",
+          "status": "creating",
           "payload": {
             "lang": "en",
             "name": "AXIS11 technology/ai-and-the-post-quantum-transition en",
