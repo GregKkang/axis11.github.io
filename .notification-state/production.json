@@ -525,7 +525,7 @@
           "acceptedAt": "2026-12-08T08:25:26.460Z"
         },
         {
-          "status": "creating",
+          "status": "created",
           "payload": {
             "lang": "ko",
             "name": "AXIS11 commodities/copper-stranded-in-america ko",
@@ -542,7 +542,8 @@
             "previewText": "미국의 관세 기대가 만들었던 구리의 교역 방향이 바뀌기 시작했다. 달러 강세와 Fed의 금리 경로 재평가, AI 관련 자산 조정이 가격 하락과 맞물렸고, 선물시장의 순매수 축소는 하락을 증폭했을 가능성이 있다. 동시에 미국 내 LME 창고에서 인도 가능한 물량이 늘면서 런던의 현물 프리미엄이 축소됐다. 12월 1일 미국 거래소 재고가 사상 최고였다는 점에서, 대규모 해외 방출이 이미 가격 급락을 일으켰다는 설명은 시기상조다. 현재의 가설은 거래소 등록과 장래 방출 가능성이 먼저 가격에 반영됐고, 중국향 선적 예약은 다음 단계의 신호라는 것이다. Reuters 11월 시장 보도 · 미국 거래소 재고 · Bloodstone 시장 데이터",
             "link": "https://axis11research.com/research/commodities/copper-stranded-in-america/ko/",
             "htmlContent": "<!doctype html><html lang=\"ko\"><body><p>AXIS11 Research</p><h1><a href=\"https://axis11research.com/research/commodities/copper-stranded-in-america/ko/\" style=\"color:#111;text-decoration:none\">구리 가격 급락의 역설 — 미국에 갇힌 재고의 역류</a></h1><p style=\"margin:0 0 18px;line-height:1.7\">미국의 관세 기대가 만들었던 구리의 교역 방향이 바뀌기 시작했다. 달러 강세와 Fed의 금리 경로 재평가, AI 관련 자산 조정이 가격 하락과 맞물렸고, 선물시장의 순매수 축소는 하락을 증폭했을 가능성이 있다. 동시에 미국 내 LME 창고에서 인도 가능한 물량이 늘면서 런던의 현물 프리미엄이 축소됐다. 12월 1일 미국 거래소 재고가 사상 최고였다는 점에서, 대규모 해외 방출이 이미 가격 급락을 일으켰다는 설명은 시기상조다. 현재의 가설은 거래소 등록과 장래 방출 가능성이 먼저 가격에 반영됐고, 중국향 선적 예약은 다음 단계의 신호라는 것이다. Reuters 11월 시장 보도 · 미국 거래소 재고 · Bloodstone 시장 데이터</p><p style=\"margin:0 0 18px;line-height:1.7\">2026년 11월 구리 가격은 약 15% 내리며 2011년 9월 이후 가장 큰 월간 낙폭을 기록했다. 9월 고점 대비 최대 하락폭은 22%였다.</p><p style=\"margin:0 0 18px;line-height:1.7\">그러나 세계 최대 구리 소비국인 중국의 실물시장에서는 정반대의 현상이 나타났다. 수입 구리의 수급 상황을 보여주는 양산 프리미엄은 11월 19일 톤당 500달러까지 올랐다. 양산 프리미엄은 중국 구매자가 수입 정련 구리를 확보하기 위해 기준가격에 얹어 지급하는 금액이다. 11월 고점 500달러에서 월말 340달러로 내려왔지만, 12월 2일 405달러로 반등했다. MCOM LME 일일 가격표 · SMM 12월 2일 평가 · Bloodstone</p><p style=\"margin:0 0 18px;line-height:1.7\">일반적으로 구리 가격이 급락하는 시기에는 제조업 경기가 나빠지고 실물 수요가 줄면서 현물 프리미엄도 내린다. 이번에는 반대였다. 이 괴리를 설명하려면 세계 구리 재고가 얼마나 많은가보다 재고가 어디에 있는가를 봐야 한다.</p><p><a href=\"https://axis11research.com/research/commodities/copper-stranded-in-america/ko/\" style=\"display:inline-block;padding:12px 20px;background:#163a36;color:#fff;text-decoration:none;border-radius:6px\">리서치 읽기</a></p><p><a href=\"{{ unsubscribe }}\">구독 취소</a></p></body></html>"
-          }
+          },
+          "campaignId": 32
         }
       ]
     }
