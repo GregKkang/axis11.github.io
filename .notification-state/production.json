@@ -525,7 +525,7 @@
           "acceptedAt": "2026-12-08T08:25:26.460Z"
         },
         {
-          "status": "ready",
+          "status": "creating",
           "payload": {
             "lang": "ko",
             "name": "AXIS11 commodities/copper-stranded-in-america ko",
