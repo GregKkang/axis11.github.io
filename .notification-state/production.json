@@ -503,7 +503,7 @@
       "sourceSha": "b32216b18eb0457d21b9acf84600ccda9872787e",
       "campaigns": [
         {
-          "status": "sending",
+          "status": "accepted",
           "payload": {
             "lang": "en",
             "name": "AXIS11 commodities/copper-stranded-in-america en",
@@ -521,7 +521,8 @@
             "link": "https://axis11research.com/research/commodities/copper-stranded-in-america/",
             "htmlContent": "<!doctype html><html lang=\"en\"><body><p>AXIS11 Research</p><h1><a href=\"https://axis11research.com/research/commodities/copper-stranded-in-america/\" style=\"color:#111;text-decoration:none\">Why Copper Fell While China Paid More: US Inventories and the Cost of New Supply</a></h1><p style=\"margin:0 0 18px;line-height:1.7\">The trade flows created by US tariff expectations have begun to reverse. A stronger dollar, a repricing of the Fed’s rate path and the correction in AI-related assets coincided with the fall, and the unwinding of long positions in futures may have amplified it. At the same time, an increase in deliverable metal at US-based LME warehouses helped ease tightness in the LME cash market. Given that US exchange stocks hit a record on 1 December, it is premature to say that a large physical release has already caused the fall. The working hypothesis is that exchange registration and the prospect of future release were priced first, and that bookings to China are the signal for the next stage. Reuters on the November market · US exchange stocks · Bloodstone market data</p><p style=\"margin:0 0 18px;line-height:1.7\">Copper fell about 15% in November 2026, the largest monthly decline since September 2011. From the September high, the maximum drawdown was 22%.</p><p style=\"margin:0 0 18px;line-height:1.7\">China’s physical market moved in the opposite direction. The Yangshan premium, which shows the balance in imported metal, rose to $500 a tonne on 19 November. It is what Chinese buyers pay above the benchmark to secure imported refined copper. From the November high of $500 it eased to $340 at month end, then rebounded to $405 on 2 December. MCOM LME daily prices · SMM assessment, 2 December · Bloodstone</p><p style=\"margin:0 0 18px;line-height:1.7\">A demand-led selloff would normally put pressure on physical premiums as well as futures. The rise in China’s import premium points to an additional supply constraint. Explaining the gap requires looking less at how much copper exists and more at where it sits.</p><p><a href=\"https://axis11research.com/research/commodities/copper-stranded-in-america/\" style=\"display:inline-block;padding:12px 20px;background:#163a36;color:#fff;text-decoration:none;border-radius:6px\">Read Research</a></p><p><a href=\"{{ unsubscribe }}\">Unsubscribe</a></p></body></html>"
           },
-          "campaignId": 31
+          "campaignId": 31,
+          "acceptedAt": "2026-12-08T08:25:26.460Z"
         },
         {
           "status": "ready",
