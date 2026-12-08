@@ -503,7 +503,7 @@
       "sourceSha": "b32216b18eb0457d21b9acf84600ccda9872787e",
       "campaigns": [
         {
-          "status": "ready",
+          "status": "creating",
           "payload": {
             "lang": "en",
             "name": "AXIS11 commodities/copper-stranded-in-america en",
