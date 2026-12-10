@@ -575,7 +575,7 @@
           "acceptedAt": "2026-12-10T02:40:24.601Z"
         },
         {
-          "status": "ready",
+          "status": "creating",
           "payload": {
             "lang": "ko",
             "name": "AXIS11 commodities/refining-cracks-narrow ko",
