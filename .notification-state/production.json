@@ -549,7 +549,7 @@
       ]
     },
     "commodities/refining-cracks-narrow": {
-      "status": "active",
+      "status": "complete",
       "sourceSha": "9c500119299dd539847645fa0f25527e9a866a33",
       "campaigns": [
         {
