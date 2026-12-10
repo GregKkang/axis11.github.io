@@ -553,7 +553,7 @@
       "sourceSha": "9c500119299dd539847645fa0f25527e9a866a33",
       "campaigns": [
         {
-          "status": "created",
+          "status": "sending",
           "payload": {
             "lang": "en",
             "name": "AXIS11 commodities/refining-cracks-narrow en",
