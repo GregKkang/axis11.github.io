@@ -547,6 +547,52 @@
           "acceptedAt": "2026-12-08T08:25:33.227Z"
         }
       ]
+    },
+    "commodities/refining-cracks-narrow": {
+      "status": "active",
+      "sourceSha": "9c500119299dd539847645fa0f25527e9a866a33",
+      "campaigns": [
+        {
+          "status": "ready",
+          "payload": {
+            "lang": "en",
+            "name": "AXIS11 commodities/refining-cracks-narrow en",
+            "sender": {
+              "name": "AXIS11 Research",
+              "email": "greg@axis11research.com"
+            },
+            "recipients": {
+              "segmentIds": [
+                1
+              ]
+            },
+            "subject": "[AXIS11 Research] Refining Margins Are Falling. Will Crude Stocks Build Next?",
+            "previewText": "US distillate production and stocks are rising, and the shortage is easing. The US spot 3-2-1 crack fell from $76.04 a barrel in the week of 25 September to $32.85 in the week of 27 November, a 56.8% narrowing. Over the same period the recovery in Gulf crude shipments added downward pressure to crude prices. US four-week average data show no broad collapse in demand, suggesting that improved supply has played an important role. EIA weekly supply estimates · IEA Oil Market Report, November 2026",
+            "link": "https://axis11research.com/research/commodities/refining-cracks-narrow/",
+            "htmlContent": "<!doctype html><html lang=\"en\"><body><p>AXIS11 Research</p><h1><a href=\"https://axis11research.com/research/commodities/refining-cracks-narrow/\" style=\"color:#111;text-decoration:none\">Refining Margins Are Falling. Will Crude Stocks Build Next?</a></h1><p style=\"margin:0 0 18px;line-height:1.7\">US distillate production and stocks are rising, and the shortage is easing. The US spot 3-2-1 crack fell from $76.04 a barrel in the week of 25 September to $32.85 in the week of 27 November, a 56.8% narrowing. Over the same period the recovery in Gulf crude shipments added downward pressure to crude prices. US four-week average data show no broad collapse in demand, suggesting that improved supply has played an important role. EIA weekly supply estimates · IEA Oil Market Report, November 2026</p><p style=\"margin:0 0 18px;line-height:1.7\">According to the IEA, world oil supply rose 2.3 mb/d month on month in October to 105.4 mb/d. Gulf crude exports reached 15 mb/d, 82% of their pre-war level, and North Sea Dated fell from $136 a barrel on 8 October to about $93 at the time of the report. Observed stocks rose 52 mb in October: oil on water increased 86 mb while on-land stocks kept falling. On a Goldman Sachs estimate cited by Reuters on 9 December, total Gulf oil exports in November were 88% of the 2025 daily average.</p><p style=\"margin:0 0 18px;line-height:1.7\">Recovering shipments can pull prices down, but constraints remain in product exports and on-land stocks. The IEA puts Gulf exports of refined products and LPG at roughly half their pre-war level. IEA Oil Market Report, November 2026 · Reuters on Gulf exports</p><p style=\"margin:0 0 18px;line-height:1.7\">From the week of 25 September to the week of 27 November, WTI fell 11.5%, New York Harbor conventional gasoline 37.8% and New York Harbor ultra-low sulphur diesel (ULSD) 23.2%. Both products fell faster than crude, but their crack spreads narrowed at different stages.</p><p><a href=\"https://axis11research.com/research/commodities/refining-cracks-narrow/\" style=\"display:inline-block;padding:12px 20px;background:#163a36;color:#fff;text-decoration:none;border-radius:6px\">Read Research</a></p><p><a href=\"{{ unsubscribe }}\">Unsubscribe</a></p></body></html>"
+          }
+        },
+        {
+          "status": "ready",
+          "payload": {
+            "lang": "ko",
+            "name": "AXIS11 commodities/refining-cracks-narrow ko",
+            "sender": {
+              "name": "AXIS11 Research",
+              "email": "greg@axis11research.com"
+            },
+            "recipients": {
+              "segmentIds": [
+                2
+              ]
+            },
+            "subject": "[AXIS11 Research] 정제유 가격의 빠른 하락 — 다음 차례는 원유 재고다",
+            "previewText": "미국 증류유 생산과 재고가 늘면서 공급 부족이 완화되고 있다. 9월 25일 주 배럴당 76.04달러였던 미국 현물 3-2-1 크랙은 11월 27일 주 32.85달러로 56.8% 축소됐다. 같은 기간 걸프 원유 수송도 회복되면서 유가에 하방 압력이 커졌다. 미국의 4주 평균 수급 지표에서 광범위한 수요 급감이 확인되지 않는다는 점도 공급 회복 쪽에 무게를 싣는다. EIA 미국 주간 공급 통계 · IEA 11월 석유시장 보고서",
+            "link": "https://axis11research.com/research/commodities/refining-cracks-narrow/ko/",
+            "htmlContent": "<!doctype html><html lang=\"ko\"><body><p>AXIS11 Research</p><h1><a href=\"https://axis11research.com/research/commodities/refining-cracks-narrow/ko/\" style=\"color:#111;text-decoration:none\">정제유 가격의 빠른 하락 — 다음 차례는 원유 재고다</a></h1><p style=\"margin:0 0 18px;line-height:1.7\">미국 증류유 생산과 재고가 늘면서 공급 부족이 완화되고 있다. 9월 25일 주 배럴당 76.04달러였던 미국 현물 3-2-1 크랙은 11월 27일 주 32.85달러로 56.8% 축소됐다. 같은 기간 걸프 원유 수송도 회복되면서 유가에 하방 압력이 커졌다. 미국의 4주 평균 수급 지표에서 광범위한 수요 급감이 확인되지 않는다는 점도 공급 회복 쪽에 무게를 싣는다. EIA 미국 주간 공급 통계 · IEA 11월 석유시장 보고서</p><p style=\"margin:0 0 18px;line-height:1.7\">IEA에 따르면 10월 세계 석유 공급은 전월보다 일평균 230만 배럴 늘어난 1억 540만 배럴이었다. 걸프 원유 수출은 일평균 1,500만 배럴로 전쟁 전의 82%까지 회복했고, 북해산 Dated 원유는 10월 8일 배럴당 136달러에서 보고서 작성 시점 약 93달러로 내렸다. 10월 관측 재고는 5,200만 배럴 늘었는데, 해상 재고가 8,600만 배럴 증가하는 동안 육상 재고는 계속 줄었다. 12월 9일 Reuters가 인용한 골드만삭스 추정에 따르면 11월 걸프 석유 전체 수출은 2025년 일평균의 88%였다.</p><p style=\"margin:0 0 18px;line-height:1.7\">수송 물량 회복이 가격을 낮출 수 있는 가운데, 제품 수출과 육상 재고에는 여전히 제약이 남아 있다. IEA는 걸프의 정제유·LPG 수출이 전쟁 전의 약 절반에 머물러 있다고 봤다. IEA 11월 석유시장 보고서 · Reuters 걸프 수출 보도</p><p style=\"margin:0 0 18px;line-height:1.7\">9월 25일 주에서 11월 27일 주까지 WTI는 11.5%, 뉴욕항 일반 휘발유는 37.8%, 뉴욕항 초저유황 디젤(ULSD)은 23.2% 내렸다. 같은 하락이지만 순서가 달랐다.</p><p><a href=\"https://axis11research.com/research/commodities/refining-cracks-narrow/ko/\" style=\"display:inline-block;padding:12px 20px;background:#163a36;color:#fff;text-decoration:none;border-radius:6px\">리서치 읽기</a></p><p><a href=\"{{ unsubscribe }}\">구독 취소</a></p></body></html>"
+          }
+        }
+      ]
     }
   }
 }
