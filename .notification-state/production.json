@@ -553,7 +553,7 @@
       "sourceSha": "9c500119299dd539847645fa0f25527e9a866a33",
       "campaigns": [
         {
-          "status": "creating",
+          "status": "created",
           "payload": {
             "lang": "en",
             "name": "AXIS11 commodities/refining-cracks-narrow en",
@@ -570,7 +570,8 @@
             "previewText": "US distillate production and stocks are rising, and the shortage is easing. The US spot 3-2-1 crack fell from $76.04 a barrel in the week of 25 September to $32.85 in the week of 27 November, a 56.8% narrowing. Over the same period the recovery in Gulf crude shipments added downward pressure to crude prices. US four-week average data show no broad collapse in demand, suggesting that improved supply has played an important role. EIA weekly supply estimates · IEA Oil Market Report, November 2026",
             "link": "https://axis11research.com/research/commodities/refining-cracks-narrow/",
             "htmlContent": "<!doctype html><html lang=\"en\"><body><p>AXIS11 Research</p><h1><a href=\"https://axis11research.com/research/commodities/refining-cracks-narrow/\" style=\"color:#111;text-decoration:none\">Refining Margins Are Falling. Will Crude Stocks Build Next?</a></h1><p style=\"margin:0 0 18px;line-height:1.7\">US distillate production and stocks are rising, and the shortage is easing. The US spot 3-2-1 crack fell from $76.04 a barrel in the week of 25 September to $32.85 in the week of 27 November, a 56.8% narrowing. Over the same period the recovery in Gulf crude shipments added downward pressure to crude prices. US four-week average data show no broad collapse in demand, suggesting that improved supply has played an important role. EIA weekly supply estimates · IEA Oil Market Report, November 2026</p><p style=\"margin:0 0 18px;line-height:1.7\">According to the IEA, world oil supply rose 2.3 mb/d month on month in October to 105.4 mb/d. Gulf crude exports reached 15 mb/d, 82% of their pre-war level, and North Sea Dated fell from $136 a barrel on 8 October to about $93 at the time of the report. Observed stocks rose 52 mb in October: oil on water increased 86 mb while on-land stocks kept falling. On a Goldman Sachs estimate cited by Reuters on 9 December, total Gulf oil exports in November were 88% of the 2025 daily average.</p><p style=\"margin:0 0 18px;line-height:1.7\">Recovering shipments can pull prices down, but constraints remain in product exports and on-land stocks. The IEA puts Gulf exports of refined products and LPG at roughly half their pre-war level. IEA Oil Market Report, November 2026 · Reuters on Gulf exports</p><p style=\"margin:0 0 18px;line-height:1.7\">From the week of 25 September to the week of 27 November, WTI fell 11.5%, New York Harbor conventional gasoline 37.8% and New York Harbor ultra-low sulphur diesel (ULSD) 23.2%. Both products fell faster than crude, but their crack spreads narrowed at different stages.</p><p><a href=\"https://axis11research.com/research/commodities/refining-cracks-narrow/\" style=\"display:inline-block;padding:12px 20px;background:#163a36;color:#fff;text-decoration:none;border-radius:6px\">Read Research</a></p><p><a href=\"{{ unsubscribe }}\">Unsubscribe</a></p></body></html>"
-          }
+          },
+          "campaignId": 33
         },
         {
           "status": "ready",
