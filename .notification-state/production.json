@@ -603,7 +603,7 @@
       "sourceSha": "e2f084a73d8713a2e33c915054d50f7af1ac5d75",
       "campaigns": [
         {
-          "status": "creating",
+          "status": "created",
           "payload": {
             "lang": "en",
             "name": "AXIS11 technology/ai-and-critical-infrastructure en",
@@ -620,7 +620,8 @@
             "previewText": "AI dominates the news, promising higher productivity and new investment opportunities. Alongside those expectations sit concerns ranging from AI-assisted cyber attacks to the risks of far more capable systems. As a parent, I find the prospect of essential services becoming more vulnerable troubling enough without resolving the most extreme scenarios.",
             "link": "https://axis11research.com/research/technology/ai-and-critical-infrastructure/",
             "htmlContent": "<!doctype html><html lang=\"en\"><body><p>AXIS11 Research</p><h1><a href=\"https://axis11research.com/research/technology/ai-and-critical-infrastructure/\" style=\"color:#111;text-decoration:none\">AI and Systemic Risk: Can Safeguards Keep Pace with Autonomous Agents?</a></h1><p style=\"margin:0 0 18px;line-height:1.7\">AI dominates the news, promising higher productivity and new investment opportunities. Alongside those expectations sit concerns ranging from AI-assisted cyber attacks to the risks of far more capable systems. As a parent, I find the prospect of essential services becoming more vulnerable troubling enough without resolving the most extreme scenarios.</p><p style=\"margin:0 0 18px;line-height:1.7\">This note moves beyond my usual focus on economics, asset markets and monetary policy to examine how AI could create systemic risk. I approach the subject as an investment analyst rather than a security specialist, reviewing recent research and distinguishing its findings from my interpretation.</p><p style=\"margin:0 0 18px;line-height:1.7\">Three questions guide the discussion: how much damage does an infrastructure outage cause; what changes when an AI agent receives authority to act; and why might deploying effective defences be harder than developing attack capabilities?</p><p style=\"margin:0 0 18px;line-height:1.7\">A Method to Estimate the Economy-Wide Consequences of Widespread, Long Duration Electric Power Interruptions, published in Nature Communications in 2025, surveyed customers of the Illinois utility ComEd about hypothetical long-duration blackouts. The authors used the responses to estimate how firms and households would adapt, including through backup generation and relocation. They then modelled the effects across the regional economy using a computable general equilibrium (CGE) model.</p><p><a href=\"https://axis11research.com/research/technology/ai-and-critical-infrastructure/\" style=\"display:inline-block;padding:12px 20px;background:#163a36;color:#fff;text-decoration:none;border-radius:6px\">Read Research</a></p><p><a href=\"{{ unsubscribe }}\">Unsubscribe</a></p></body></html>"
-          }
+          },
+          "campaignId": 35
         },
         {
           "status": "ready",
