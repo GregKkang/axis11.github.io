@@ -625,7 +625,7 @@
           "acceptedAt": "2026-12-16T00:28:14.369Z"
         },
         {
-          "status": "creating",
+          "status": "created",
           "payload": {
             "lang": "ko",
             "name": "AXIS11 technology/ai-and-critical-infrastructure ko",
@@ -642,7 +642,8 @@
             "previewText": "최근 접하는 뉴스의 상당 부분은 AI에 관한 것이다. 생산성 향상과 새로운 투자 기회에 대한 기대가 큰 반면, AI를 활용한 사이버 공격부터 더 발전한 AI가 인류의 생존을 위협할 수 있다는 극단적인 시나리오까지 등장한다. 시나리오의 현실성을 떠나 아이를 키우는 부모 입장에서는 충분히 걱정스러운 이야기다.",
             "link": "https://axis11research.com/research/technology/ai-and-critical-infrastructure/ko/",
             "htmlContent": "<!doctype html><html lang=\"ko\"><body><p>AXIS11 Research</p><h1><a href=\"https://axis11research.com/research/technology/ai-and-critical-infrastructure/ko/\" style=\"color:#111;text-decoration:none\">AI 시대의 새로운 시스템 리스크?</a></h1><p style=\"margin:0 0 18px;line-height:1.7\">최근 접하는 뉴스의 상당 부분은 AI에 관한 것이다. 생산성 향상과 새로운 투자 기회에 대한 기대가 큰 반면, AI를 활용한 사이버 공격부터 더 발전한 AI가 인류의 생존을 위협할 수 있다는 극단적인 시나리오까지 등장한다. 시나리오의 현실성을 떠나 아이를 키우는 부모 입장에서는 충분히 걱정스러운 이야기다.</p><p style=\"margin:0 0 18px;line-height:1.7\">이번에는 평소 다루던 경제, 자산시장, 통화정책에서 벗어나 AI가 우리 사회에 어떤 시스템 리스크를 가져올 수 있는지 생각해 보려 한다. 나는 사이버 보안 전문가가 아니다. 그래서 직접적인 데이터 분석보다는 최근 학술 연구의 결과를 소개하고 그 위에 내 생각을 얹는다.</p><p style=\"margin:0 0 18px;line-height:1.7\">질문은 세 가지다. 주요 인프라가 중단되면 경제적 피해는 얼마나 커지는가. AI Agent에 실제 업무 권한을 부여하면 어떤 위험이 생기는가. 그리고 AI가 공격과 방어 양쪽의 능력을 모두 높이더라도 방어자가 불리해지는 조건은 무엇인가.</p><p style=\"margin:0 0 18px;line-height:1.7\">2025년 Nature Communications에 실린 A Method to Estimate the Economy-Wide Consequences of Widespread, Long Duration Electric Power Interruptions는 미국 일리노이주 전력회사 ComEd의 고객을 대상으로 가상의 장기 정전에 대한 설문을 실시했다. 연구진은 기업과 가계의 대체 전력 사용, 이전 등 대응 행동을 지역 경제 전체로 확장하고 계산가능 일반균형(CGE) 모형으로 손실을 추정했다.</p><p><a href=\"https://axis11research.com/research/technology/ai-and-critical-infrastructure/ko/\" style=\"display:inline-block;padding:12px 20px;background:#163a36;color:#fff;text-decoration:none;border-radius:6px\">리서치 읽기</a></p><p><a href=\"{{ unsubscribe }}\">구독 취소</a></p></body></html>"
-          }
+          },
+          "campaignId": 36
         }
       ]
     }
