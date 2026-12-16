@@ -625,7 +625,7 @@
           "acceptedAt": "2026-12-16T00:28:14.369Z"
         },
         {
-          "status": "created",
+          "status": "sending",
           "payload": {
             "lang": "ko",
             "name": "AXIS11 technology/ai-and-critical-infrastructure ko",
