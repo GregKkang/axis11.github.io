@@ -1,0 +1,9 @@
+ol[aria-label="Daily market briefings"] > [hidden] { display: none !important; }
+#daily-update-title { scroll-margin-top: 6rem; }
+.pulse-page-summary { margin: 0 0 1.25rem; color: hsl(var(--muted-foreground)); font-size: .875rem; }
+.pulse-pagination { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: 2rem; }
+.pulse-pagination a, .pulse-pagination span { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.75rem; padding: .5rem .875rem; border: 1px solid hsl(var(--border)); border-radius: .25rem; font-size: .875rem; color: hsl(var(--navy)); }
+.pulse-pagination a:hover { border-color: hsl(var(--gold)); }
+.pulse-pagination a:focus-visible { outline: 2px solid hsl(var(--gold)); outline-offset: 3px; }
+.pulse-pagination a[aria-current="page"] { background: hsl(var(--navy)); color: white; border-color: hsl(var(--navy)); }
+.pulse-pagination [aria-disabled="true"] { opacity: .4; }

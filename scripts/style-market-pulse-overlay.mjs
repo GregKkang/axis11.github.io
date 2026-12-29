@@ -22,4 +22,10 @@ html = html.replace(/<div id="market-pulse-explainer"[^>]*>[\s\S]*?<\/div>/g, ""
 const introEnd = "Explore how the market narrative is changing and how it relates to observed returns.</p>";
 if (!html.includes(introEnd)) throw new Error("Market Pulse introduction not found");
 html = html.replace(introEnd, introEnd + explainer);
-await writeFile(file, html.replace("</head>", style + "</head>"));
+const paginationCss = await readFile(new URL("../src/styles/market-pulse-pagination.css", import.meta.url), "utf8");
+const paginationJs = await readFile(new URL("../src/lib/market-pulse-pagination.js", import.meta.url), "utf8");
+html = html.replace(/<style id="market-pulse-pagination-style">[\s\S]*?<\/style>/g, "")
+  .replace(/<script id="market-pulse-pagination-script">[\s\S]*?<\/script>/g, "");
+html = html.replace("</head>", style + '<style id="market-pulse-pagination-style">' + paginationCss + '</style></head>');
+html = html.replace("</body>", '<script id="market-pulse-pagination-script">' + paginationJs.replace("export function", "function") + '\ninitMarketPulsePagination();</script></body>');
+await writeFile(file, html);

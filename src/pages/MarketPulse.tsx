@@ -1,4 +1,6 @@
 import { useEffect } from "react";
+import { initMarketPulsePagination } from "@/lib/market-pulse-pagination";
+import "@/styles/market-pulse-pagination.css";
 import { Activity, ArrowUpRight } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -6,6 +8,7 @@ import { pulseDate, pulseGap, pulsePercent, pulsePosts, pulseUrl } from "@/lib/m
 
 const MarketPulse = () => {
   useEffect(() => { document.title = "Market Pulse | Axis11 Research"; }, []);
+  useEffect(() => initMarketPulsePagination(), []);
   return (
     <div className="min-h-screen flex flex-col bg-cream">
       <Navbar />
